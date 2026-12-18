@@ -1,6 +1,6 @@
 # Desenhando Sem Dom — Análise e Guia Independente
 
-> Página editorial independente dedicada à análise informativa do curso online de desenho realista **Desenhando Sem Dom**, criado por Tyago Rodrigues (Art Rodrigues).
+> Página independente dedicada à análise do curso online de desenho realista **Desenhando Sem Dom**, criado por Tyago Rodrigues (Art Rodrigues). Este site não é a página oficial do produtor e utiliza links de afiliado na seção de planos que direcionam ao checkout oficial da Hotmart.
 
 ## Sobre o curso analisado
 
@@ -35,4 +35,4 @@
 
 ## Página principal
 
-- [Análise completa do curso Desenhando Sem Dom](https://desenhandosemdom.net.br/)
+- (https://desenhandosemdom.net.br/)
